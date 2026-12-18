@@ -1,10 +1,10 @@
-﻿# Logbelts ERP — descargas
+# Logbelts ERP — descargas
 
 Instaladores de **Logbelts ERP** para Windows 10 y 11 (64 bits). Este repositorio contiene solo los instaladores publicados; el código del sistema es privado.
 
-**Versión actual: 2.1.0.** Para las novedades, mirá [las notas de la versión](../../releases/latest).
+**Versión actual: 2.1.1.** Para las novedades, mirá [las notas de la versión](../../releases/latest).
 
-> Si tenés la 2.0.0 instalada, la 2.1.0 hay que instalarla a mano una sola vez, porque la 2.0.0 no traía el actualizador. Las versiones siguientes llegan solas.
+> Si tenés la 2.0.0 instalada, la versión nueva hay que instalarla a mano una sola vez, porque la 2.0.0 no traía el actualizador. Las versiones siguientes llegan solas.
 
 ## Cómo instalar
 
